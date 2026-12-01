@@ -6,9 +6,9 @@ namespace Errandy.Infrastructure.Persistence.Repositories;
 
 public class WalletRepository : IWalletRepository
 {
-    private readonly AppDbContext _db;
+    private readonly ErrandyDbContext _db;
 
-    public WalletRepository(AppDbContext db)
+    public WalletRepository(ErrandyDbContext db)
     {
         _db = db;
     }

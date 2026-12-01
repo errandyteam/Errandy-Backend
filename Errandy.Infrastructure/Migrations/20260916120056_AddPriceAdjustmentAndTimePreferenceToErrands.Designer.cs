@@ -11,7 +11,7 @@ using Npgsql.EntityFrameworkCore.PostgreSQL.Metadata;
 
 namespace Errandy.Infrastructure.Migrations
 {
-    [DbContext(typeof(AppDbContext))]
+    [DbContext(typeof(ErrandyDbContext))]
     [Migration("20260916120056_AddPriceAdjustmentAndTimePreferenceToErrands")]
     partial class AddPriceAdjustmentAndTimePreferenceToErrands
     {

@@ -6,9 +6,9 @@ namespace Errandy.Infrastructure.Persistence.Repositories;
 
 public class TransactionRepository : ITransactionRepository
 {
-    private readonly AppDbContext _db;
+    private readonly ErrandyDbContext _db;
 
-    public TransactionRepository(AppDbContext db)
+    public TransactionRepository(ErrandyDbContext db)
     {
         _db = db;
     }

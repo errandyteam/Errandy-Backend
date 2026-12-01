@@ -3,9 +3,9 @@ using Microsoft.EntityFrameworkCore.Design;
 
 namespace Errandy.Infrastructure.Persistence;
 
-public class AppDbContextFactory : IDesignTimeDbContextFactory<AppDbContext>
+public class ErrandyDbContextFactory : IDesignTimeDbContextFactory<ErrandyDbContext>
 {
-    public AppDbContext CreateDbContext(string[] args)
+    public ErrandyDbContext CreateDbContext(string[] args)
     {
         var connectionString =
             Environment.GetEnvironmentVariable("ConnectionStrings__DefaultConnection");
@@ -16,9 +16,9 @@ public class AppDbContextFactory : IDesignTimeDbContextFactory<AppDbContext>
                 "ConnectionStrings__DefaultConnection environment variable is required for EF design-time operations.");
         }
 
-        var optionsBuilder = new DbContextOptionsBuilder<AppDbContext>();
+        var optionsBuilder = new DbContextOptionsBuilder<ErrandyDbContext>();
         optionsBuilder.UseNpgsql(connectionString);
 
-        return new AppDbContext(optionsBuilder.Options);
+        return new ErrandyDbContext(optionsBuilder.Options);
     }
 }

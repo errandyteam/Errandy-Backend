@@ -8,10 +8,10 @@ using TransactionEntity = Errandy.Domain.Entities.Transaction;
 
 namespace Errandy.Infrastructure.Persistence;
 
-public class AppDbContext : DbContext, IUnitOfWork, IApplicationDbContext
+public class ErrandyDbContext : DbContext, IUnitOfWork, IApplicationDbContext
 {
-    public AppDbContext(
-        DbContextOptions<AppDbContext> options)
+    public ErrandyDbContext(
+        DbContextOptions<ErrandyDbContext> options)
         : base(options)
     {
     }
